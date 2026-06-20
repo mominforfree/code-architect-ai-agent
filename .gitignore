@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+workspace/attempts/*
+!workspace/attempts/.gitkeep
+
+workspace/outputs/*
+!workspace/outputs/.gitkeep
